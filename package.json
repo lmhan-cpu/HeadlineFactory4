@@ -1,0 +1,18 @@
+{
+  "name": "headline-factory-4-professional",
+  "version": "4.0.0-alpha.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@vitejs/plugin-basic-ssl": "latest",
+    "vite": "latest",
+    "chart.js": "latest",
+    "gsap": "latest"
+  },
+  "devDependencies": {}
+}

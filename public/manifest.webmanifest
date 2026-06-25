@@ -1,0 +1,9 @@
+{
+  "name": "Headline Factory 4.0 Professional Edition",
+  "short_name": "HF4",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#05040a",
+  "theme_color": "#f59e0b",
+  "description": "AI × Media Literacy × Newsroom Simulation × Education Platform"
+}
