@@ -1,3 +1,4 @@
+import { events } from '../data/events.js';
 import { getCurrentEvent, mutate, resetState } from '../store/gameStore.js';
 import { clamp } from '../utils/formatter.js';
 
@@ -102,7 +103,7 @@ export function publish() {
 
 export function nextEvent() {
   mutate(state => {
-    if (state.currentEventIndex < 1) state.currentEventIndex += 1;
+    if (state.currentEventIndex < events.length - 1) state.currentEventIndex += 1;
     state.step = 0;
     state.collectedIds = [];
     state.selectedMaterialIds = [];

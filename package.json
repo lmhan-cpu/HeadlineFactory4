@@ -1,12 +1,13 @@
 {
   "name": "headline-factory-4-professional",
-  "version": "4.0.0-alpha.1",
+  "version": "4.0.0-alpha.2",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "vite --host 0.0.0.0",
     "build": "vite build",
-    "preview": "vite preview --host 0.0.0.0"
+    "preview": "vite preview --host 0.0.0.0",
+    "check": "node --check src/main.js"
   },
   "dependencies": {
     "@vitejs/plugin-basic-ssl": "latest",

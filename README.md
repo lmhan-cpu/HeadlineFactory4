@@ -179,3 +179,23 @@ Sprint 2：Image Factory
 4. 圖片風險分級。
 5. 圖片歷史紀錄。
 
+
+
+## Sprint 1.1 Update
+
+本版新增完整專案骨架，讓 HF4 從可玩 Alpha 進入可維護開發狀態。新增重點：
+
+- `src/config/`：App 與遊戲參數設定。
+- `src/engine/`：事件流程、分數、審計與規則層。
+- `src/components/`：Layout、Cards、Panels、Modals 元件雛形。
+- `src/services/`：AI 與儲存服務 Adapter。
+- `src/scenes/`：Intro、Game、Ending 場景入口。
+- `docs/`：架構、Sprint 與 GitHub 工作流程文件。
+
+建議 commit：
+
+```bash
+git add .
+git commit -m "Sprint 1.1: establish HF4 project skeleton"
+git push origin main
+```

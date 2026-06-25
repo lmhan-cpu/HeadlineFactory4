@@ -1,7 +1,7 @@
 import { events } from '../data/events.js';
 
 export const initialState = () => ({
-  version: '4.0.0-alpha.1',
+  version: '4.0.0-alpha.2',
   currentEventIndex: 0,
   step: 0,
   collectedIds: [],
